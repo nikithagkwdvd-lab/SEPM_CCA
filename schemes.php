@@ -1,0 +1,8 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Government Schemes | Nirvaran Setu</title><link rel="stylesheet" href="css/style.css"></head><body>
+<header class="site-header"><a class="brand" href="index.php">Nirvaran <span>Setu</span></a><nav><a href="index.php">Home</a><a href="register.php">File a Complaint</a><a href="track.php">Track Complaint</a><a href="schemes.php">Schemes</a><a href="login.php">Officer Login</a></nav></header>
+<main class="page-wrap"><div class="page-heading"><p class="eyebrow">PUBLIC INFORMATION</p><h1>Government schemes</h1><p>Explore a few example schemes. Check official government websites for current eligibility and application details.</p></div>
+<div class="steps-grid">
+<article class="info-card"><h3>PM-KISAN</h3><p>Income support scheme for eligible farmer families.</p><a class="text-link" href="https://pmkisan.gov.in/" target="_blank" rel="noopener">Official website ↗</a></article>
+<article class="info-card"><h3>Ayushman Bharat PM-JAY</h3><p>Government health assurance scheme for eligible families.</p><a class="text-link" href="https://pmjay.gov.in/" target="_blank" rel="noopener">Official website ↗</a></article>
+<article class="info-card"><h3>PMAY-Urban</h3><p>Housing support initiative for eligible urban households.</p><a class="text-link" href="https://pmay-urban.gov.in/" target="_blank" rel="noopener">Official website ↗</a></article>
+</div></main><footer class="footer">Nirvaran Setu · Public information</footer></body></html>

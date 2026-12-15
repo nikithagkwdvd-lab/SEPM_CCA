@@ -49,9 +49,9 @@ Tables:
 
 ## Project Team
 
-- N
-- S
-- A
+- Nikitha A Gaekwad
+- Sai Amrutha A S
+- Numa Azeeza
 
 ## Development Model
 
